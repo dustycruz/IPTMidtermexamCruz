@@ -1,0 +1,6 @@
+@IPTMidtermexamcruz_HostAddress = http://localhost:5194
+
+GET {{IPTMidtermexamcruz_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
